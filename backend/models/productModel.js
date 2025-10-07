@@ -16,30 +16,25 @@ const productSchema = new mongoose.Schema({
         type: Array,
         required: true,
     },
-//     image: {
-//     type: Array,
-//     required: false, // ⬅️ Make it optional for now
-//     default: []
-// },
     category: {
         type: String,
         required: true,
     },
-    subCategory: {
+    type: {
         type: String,
         required: true,
     },
-    sizes: {
-        type: Array,
+    uses: {
+        type: String,
         required: true,
     },
-     bestseller:{
-        type:Boolean,
+    bestseller: {
+        type: Boolean,
     },
-     date:{
-        type:Number,
-        required:true,
+    date: {
+        type: Number,
+        required: true,
     },
 })
-const productModel=mongoose.models.product || mongoose.model("product",productSchema)
+const productModel = mongoose.models.product || mongoose.model("product", productSchema)
 export default productModel

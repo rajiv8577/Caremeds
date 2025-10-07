@@ -8,8 +8,8 @@ const Footer = () => {
 
         <div>
           <img src={assets.logo} alt="FOREVER" className='mb-5 w-32' />
-          <p className='w-full md:w-2/3 text-gray-600'>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fuga natus accusantium iste? Nesciunt dignissimos beatae doloribus, accusantium eum hic mollitia modi nisi vero iure corrupti, sed repellendus voluptates fugit veniam?
+          <p className='w-full md:w-2/3 text-gray-600 text-justify'>
+            Caremeds is your one-stop online medicine store offering a wide range of Allopathic, Ayurvedic, and Homeopathic products. From fever relief to daily wellness, we deliver trusted, genuine medicines right to your doorstep - fast, safe, and hassle-free every time.
           </p>
         </div>
 
@@ -26,15 +26,15 @@ const Footer = () => {
         <div>
           <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
           <ul className='flex flex-col gap-1 text-gray-600'>
-            <li>+1-212-456-7890</li>
-            <li>divyanshuTheGreat@gmail.com</li>
+            <li>+91 9876543210</li>
+            <li>caremeds@gmail.com</li>
           </ul>
         </div>
       </div>
 
       <div>
         <hr />
-        <p className='py-5 text-sm text-center'>Copyright 2025@ forever.com - All Right Reserved</p>
+        <p className='py-5 text-sm text-center'>&copy; 2025 @ caremeds.com - All Right Reserved</p>
       </div>
       
     </div>

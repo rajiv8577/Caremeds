@@ -15,9 +15,9 @@ const LatestCollection = () => {
   return (
     <div className='my-10'>
       <div className='text-center py-8 text-3xl' >
-        <Title text1={"LATEST"} text2={"COLLECTIONS"} />
+        <Title text1={"MOST"} text2={"PRESCRIBED"} />
         <p className='w-3/4 m-auto text-xs sm:text-sm md:text-base text-gray-600'>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laudantium voluptatem ex delenit
+        Explore our top-prescribed medicines recommended by doctors for common and chronic conditions.
         </p>
       </div>
       {/* Rendering Product */}
